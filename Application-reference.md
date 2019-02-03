@@ -12,10 +12,15 @@ ApplicationManifest.xmlにはアプリの情報、strings.xmlには文字列を�
 MainActivityクラスはListActivity、ModalActivity、CustomActivityのどれかの子クラスとして用いる。
 デフォルトコンストラクタ（引数にApplicationManifestだけを取り、親クラスに渡す）もの、onCreate(Bundle bundle)、onStop(Response response)を最低限実装する必要がある。
 
+### Initializerクラス
+アプリ読み込み時に読み込まれるクラスで、Nukkitへのイベントリスナの設置、staticクラスの初期化などに用いる。
+
 ### 複数のActivityを使用する
 新しいActivityの開始には同様のクラスを作り、Activity#start(Player, Map<String, String>)を用いる。第二引数は文字列ファイルであり、メインクラスで取得できるBundle#getStrings()ないしはStringLoader#load(InputStream)で生成できる。
 
 CustomActivityでの各要素の配置方法はNukkitFormAPIと同様。
+
+ActivityProcessor.startActivity(Player, String appName)でほかのアプリを開始することもできる。
 
 ### Activityのレスポンス
 レスポンスは各アクティビティのonStop(Response)をオーバーライドすることで取得でき、アクティビティにそれぞれ対応したListResponse、CustomResponse、ModalResponseが用意されているので、適宜キャストして用いたい。
@@ -24,6 +29,9 @@ CustomActivityでの各要素の配置方法はNukkitFormAPIと同様。
 
 各アクティビティでの言語はBundle#getString(String name)で取得できる。文字列は前述の通りxmlで記述する。（ハードコーディングでも可。）
 
+## バッググラウンド処理について
+AbstractServiceクラスを継承したクラスを作り、ServiceManager#startServiceでサービスを開始することで、バックグラウンドでの処理をすることができる。
+
 ## Nukkitへのアクセス
 ### しふぉん操作中のPlayerオブジェクトの取得
 `Bundle#getCPhone()#getPlayer()`
@@ -31,3 +39,5 @@ CustomActivityでの各要素の配置方法はNukkitFormAPIと同様。
 `SharingData#pluginInstance`
 ### Serverインスタンスを取得
 `ShariingData#server`
+### イベントリスナ
+上記Initializerクラスの通り
