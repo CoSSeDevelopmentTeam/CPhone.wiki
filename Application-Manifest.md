@@ -20,10 +20,13 @@ Applicationタグの中に記載します。
 アプリケーションのバージョンを記入します。これは機能を把握する上で必要でありウェブサイトにも更新内容を掲載するため、開発者はアップデートを行った後必ずサーバー主に通知しアップデートとサイトの更新を要求してください。
 ### main
 アプリケーションのメインアクティビティのパスを設定します。これはActivityタグの中に以下のように記載します。  
-`<Activity>  `  
-`　　<name>MainActivity</name>`  
-`　　<main>net.comorevi.cpapp.wallet.MainActivity</main>`  
-`</Activity>`  
+```xml
+<Activity>
+    <name>MainActivity</name>
+    <main>net.comorevi.cpapp.wallet.MainActivity</main>
+</Activity>  
+```  
+
 ### description
 アプリケーションの説明を記入してください。ここに書かれた説明文はしふぉん内でアプリを管理するAppMarketからユーザーが確認するものになります。
 ### author
