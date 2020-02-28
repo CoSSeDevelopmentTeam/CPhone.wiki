@@ -1,6 +1,9 @@
+<hr>
+CPhoneで表示する単一のフォームは「Activity（アクティビティ）」と呼ばれる単位で構成されており、ListActivity、ModalActivity、CustomActivityの三種類が存在します。これらはすべてActivityBaseクラスの子クラスです。各アプリケーションはこれらのいずれかを継承して実装していくことになります。
+またActivityはライフサイクルを持ち、段階によってonStart()→onCreate(Bundle)→onPause()→onStop(Response)→onDestroy()の順で処理が進んでいきます。 
+<hr> 
+  
 # ActivityBase
-CPhoneで表示する単一のフォームは「Activity（アクティビティ）」と呼ばれる単位で構成されており、ListActivity、ModalActivity、CustomActivityの三種類が存在します。これらはすべてActivityBaseクラスの子クラスです。各アプリケーションはこれらのいずれかを継承して実装していくことになります。  
-またActivityはライフサイクルを持ち、段階によってonStart()→onCreate(Bundle)→onPause()→onStop(Response)→onDestroy()の順で処理が進んでいきます。  
 ## onStart()
 アプリケーションリストでアプリ名がクリックされた直後に呼ばれます。オーバーライドは任意です。  
 ## onCreate(Bundle)
