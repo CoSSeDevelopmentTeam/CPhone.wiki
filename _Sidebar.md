@@ -4,6 +4,7 @@
 ### アプリ開発
 [アプリ開発の概要と流れ](https://github.com/CoSSeDevelopmentTeam/CPhone/wiki/アプリ開発の概要と流れ)  
 [ApplicationManifest.xmlの書き方](https://github.com/CoSSeDevelopmentTeam/CPhone/wiki/Application-Manifest)  
+[リファレンス](https://github.com/CoSSeDevelopmentTeam/CPhone/wiki/Application-reference)  
   
 ### APIドキュメント
 [Activity](https://github.com/CoSSeDevelopmentTeam/CPhone/wiki/Activity)
