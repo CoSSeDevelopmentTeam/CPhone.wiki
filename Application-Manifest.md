@@ -1,5 +1,7 @@
 # About ApplicationManifest
-しふぉんアプリを作成する上で必ず書かなければならないもののひとつがApplicationManifest.xmlファイルです。このページでは具体的にどのようなことを書くか項目ごとに説明していきます。
+しふぉんアプリを作成する上で必ず書かなければならないもののひとつがApplicationManifest.xmlファイルです。このページでは具体的にどのようなことを書くか項目ごとに説明していきます。  
+  
+サンプルは[こちら](https://github.com/CoSSeDevelopmentTeam/CPhone/blob/master/src/main/resources/ApplicationManifest.xml)  
 ## ApplicationManifestで求められる項目
 * title: アプリケーションの名前です。これはアプリケーションのJARファイルと同一である必要があります。
 * version: アプリケーションのバージョンを設定します。
