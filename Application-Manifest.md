@@ -12,6 +12,7 @@
 * permission: どの権限のプレイヤーがアプリケーションを利用できるか設定します。
 * price: アプリケーションの価格を設定します。
 * isVisible: アプリ一覧にこのアプリケーションを表示するかどうかを指定します（true or false）。
+* external-lang（任意）: 他の言語でのアプリ名・説明を記載します。
 ## 各項目の詳細
 ### title
 アプリケーションの名前を入力します。これは必ずアプリケーションのJARファイルと同じ名前である必要があります。つまり、アプリケーションのJARファイルの名前にバージョン等が入っていると正常に動作しません。
@@ -21,10 +22,10 @@ Applicationタグの中に記載します。
 ### main
 アプリケーションのメインアクティビティのパスを設定します。これはActivityタグの中に以下のように記載します。  
 ```xml
-<Activity>
+<activity>
     <name>MainActivity</name>
     <main>net.comorevi.cpapp.wallet.MainActivity</main>
-</Activity>  
+</activity>  
 ```  
 
 ### description
@@ -37,3 +38,17 @@ Applicationタグの中に記載します。
 * operator: オペレーター権限を持ったプレイヤーのみが利用できます。
 * owner: サーバー主だけが利用できます。
 * everyone: 全てのユーザーが利用でき、この値が設定されたアプリケーションはAppMarketアプリからインストール、またはアンインストールが可能です。
+### external-lang
+アプリを他の言語にも対応させる際のアプリの表示名と説明を記載します。これらは主にホームの「アプリ」とAppMarketアプリにて使用されます。なお、ユーザーが要求した言語がexternal-lang内にて記載されていない場合は、applicationタグ内の項目が優先して使用されます。  
+```xml
+<external-lang>
+        <lang region="en">
+            <title>SampleApp</title>
+            <description>This is a Sample CPhone application.</description>
+        </lang>
+        <lang region="ja">
+            <title>サンプルアプリ</title>
+            <description>これはサンプルのしふぉんあぷりです。</description>
+        </lang>
+</external-lang>
+```
